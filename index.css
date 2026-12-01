@@ -13,6 +13,7 @@ body {
 .card {
   width: min(32rem, calc(100% - 3rem));
   padding: 2rem;
+  border: 1px solid #dfe5ec;
   border-radius: 1rem;
   background-color: #ffffff;
   box-shadow: 0 1rem 2.5rem rgb(35 48 68 / 12%);
