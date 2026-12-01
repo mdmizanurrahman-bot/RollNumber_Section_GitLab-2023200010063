@@ -1,0 +1,26 @@
+:root {
+  color: #233044;
+  background-color: #f4f6f8;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+}
+
+.card {
+  width: min(32rem, calc(100% - 3rem));
+  padding: 2rem;
+  border-radius: 1rem;
+  background-color: #ffffff;
+  box-shadow: 0 1rem 2.5rem rgb(35 48 68 / 12%);
+}
+
+.course {
+  color: #52657f;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
